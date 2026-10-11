@@ -19,3 +19,17 @@ Quattro giorni dopo il pari tra Como e Cremonese mette la strada in discesa per 
 <br><br>
 Il seguito in Serie A sarà breve e avaro di soddisfazioni, ma le strade di Crialesi e del Catania si incroceranno di nuovo nel 1995/96, in Serie C2. Crialesi è l'allenatore dell'Astrea nella triste giornata della prima gara interna del Catania dopo la morte di <a href="/posts/presidenti/23massiminoangelo/" target="_BLANK">Angelo Massimino</a>. 
 Ma a distanza di decenni, Crialesi resta l’eroe dell’Olimpico: non potrebbe essere altrimenti, viste le forti emozioni di quella settimana romana, il cui racconto quasi leggendario si tramanda di generazione in generazione come pochi altri momenti della storia rossazzurra.
+
+<br>
+<h2>Bibliografia e Sitografia</h2>
+
+<ul>
+ 	<li>Antonio Buemi, Carlo Fontanelli, Roberto Quartarone, Alessandro Russo, Filippo Solarino, "<a href="http://tuttoilcatania.altervista.org/" target="_blank" rel="noopener">Tutto il Catania Minuto per Minuto</a>", Geo edizioni, 2011.</li>
+ 	<li>Antonio Buemi, Carlo Fontanelli, Roberto Quartarone, Alessandro Russo, Filippo Solarino, <b>"Il rosso, l'azzurro - Catania, novant'anni di una maglia"</b>, Geo edizioni, 2020.</li>
+<li>Carmelo Gennaro, Luigi Prestinenza, <b>Dal fondo un traversone. Sessant’anni di Catania</b>, A&B editrice,2003.</li>
+<li>Salvatore Emanuele, <b><a href="https://www.calciocatania.com/articoli/articoli.php?Bonucci-come-Crialesi-Wembley-2020-21-come-Roma-1983-il-calciatore-invasore-9128" target="_BLANK">«Bonucci come Crialesi, Wembley 2020/21 come Roma 1983: il 'calciatore-invasore'»</b></a>, CalcioCatania.com, 7 luglio 2021, consultato il 5 settembre 2026. 
+</li>
+
+<li><a href="https://youtu.be/HQrF7apU3KI?si=2xY8N1G_1ESoL40k" target="_BLANK">"La marcia su Roma e il Catania in Paradiso"</a>, La Tribù del calcio, 14 maggio 2013, consultato il 31 agosto 2026.</li>
+
+</ul>
