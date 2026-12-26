@@ -1,5 +1,5 @@
 baseURL = '/'
-languageCode = 'it'
+locale = "it-IT"
 title = 'BAnt'
 theme = "mainroad"
 
