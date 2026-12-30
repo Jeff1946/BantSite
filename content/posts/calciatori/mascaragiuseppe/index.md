@@ -15,7 +15,7 @@ Nasce a Caltagirone ma cresce a Comiso, dove il padre fa il venditore ambulante.
 Quest'ultima opzione svanisce presto. Nel 1995 milita nelle giovanili del Ragusa in Serie D. Due anni più tardi, appena maggiorenne, esordisce fra i professionisti con la Battipagliese.
 
 <!--more-->
-Ci vuole un gol al Catania in Coppa Italia, il terzo ai rossazzurri, castigati già con le maglie delle due campane, perché Mascara sbarchi alle falde dell'Etna e torni protagonista con una stagione esaltante in Serie B, prima che i <a href="/posts/presidenti/28gaucciriccardo/" target="_BLANK">Gaucci</a>lo dirottino a Perugia. Svincolatosi a seguito del fallimento degli umbri, rieccolo con la maglia del Catania nel 2005/06, pilastro di una squadra fortissima con cui si guadagna la Serie A e apre un ciclo d'oro.
+Ci vuole un gol al Catania in Coppa Italia, il terzo ai rossazzurri, castigati già con le maglie delle due campane, perché Mascara sbarchi alle falde dell'Etna e torni protagonista con una stagione esaltante in Serie B, prima che i <a href="/posts/presidenti/28gaucciriccardo/" target="_BLANK">Gaucci</a> lo dirottino a Perugia. Svincolatosi a seguito del fallimento degli umbri, rieccolo con la maglia del Catania nel 2005/06, pilastro di una squadra fortissima con cui si guadagna la Serie A e apre un ciclo d'oro.
 <br><br>
 Anche in Serie A, nonostante l'ottimo impatto, gli imprevisti non mancano. Nel derby con il Messina commette una colossale ingenuità: già ammonito si toglie la maglia per festeggiare il gol del pareggio e si becca il secondo giallo.
 <br>
@@ -28,6 +28,8 @@ Queste giocate spettacolari lo rendono non più ignorabile e il 6 giugno 2009 ti
 Un'altra perla è il cucchiaio con cui Mascara trasforma il rigore nello storico 3-1 inflitto all'Inter destinata al <i>triplete</i> nel 2009/10. L'allenatore Siniša Mihajlović, che non immaginava le intenzioni del suo giocatore, a fine gara ammette fra il serio e il faceto che, se avesse sbagliato, lo avrebbe «attaccato al muro».
 <br><br>
 Il finale della sua avventura a Catania non è perfetto come avrebbe meritato. Si congeda nel gennaio del 2011, quando non trova l'accordo per rinnovare il contratto in scadenza e passa al Napoli, dopo sei stagioni e mezza in rossazzurro.
+<br><br>
+[...]
 <br><br>
 <b>N.B.: La versione integrale sarà disponibile nel volume cartaceo che uscirà a dicembre 2027.</b>
 <br><br>
