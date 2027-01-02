@@ -2,9 +2,10 @@ name: Deploy Hugo site to Altervista
 
 on:
   push:
-    branches:
-      - main  # Cambia se usi un altro branch
-
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '30 5 * * *'
 jobs:
   deploy:
     runs-on: ubuntu-latest
